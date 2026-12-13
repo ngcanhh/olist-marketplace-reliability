@@ -1,0 +1,8 @@
+check,observed,expected,status
+rows_preserved,99441.0,99441.0,PASS
+unique_order_ids,0.0,0.0,PASS
+merchandise_value_reconciled,13591643.7,13591643.7,PASS
+freight_charged_reconciled,2251909.54,2251909.54,PASS
+payment_value_reconciled,16008872.12,16008872.12,PASS
+invalid_item_money_rows,0.0,0.0,PASS
+invalid_payment_money_rows,0.0,0.0,PASS

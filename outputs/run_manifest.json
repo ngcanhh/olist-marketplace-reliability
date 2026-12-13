@@ -1,0 +1,32 @@
+{
+  "completed_at_utc": "2026-12-13T19:22:33.289685+00:00",
+  "status": "PASS",
+  "python": "3.15.2",
+  "notebook_executed": true,
+  "packages": {
+    "pandas": "3.1.2",
+    "numpy": "2.5.5",
+    "duckdb": "2.0.1",
+    "matplotlib": "3.11.2"
+  },
+  "input_and_code_sha256": {
+    "config/analysis.json": "bbcc46dea0a96cb52df40102d7d06e4104014b481d9454f3d0b6cc71ac7ac9a9",
+    "scripts/build_database.py": "21f8d9c986176d20a2763fc3806b46580c7645670f7a4167a7499a72eee1cab0",
+    "scripts/build_order_mart.py": "f45a3f86b921c4b1bb3b08844749a1c395044105404f2b15eaf7c786320d734f",
+    "scripts/build_results_notebook.py": "8b4cfcd6714e62aac872959ba21737eb90e5426dad2d9a29a3a67bf27a23e996",
+    "scripts/download_data.py": "98586837242d92c660a4b728034f07444651556a9c67260e0f9655ca56f13e9d",
+    "scripts/inventory_raw.py": "666a69e53295628fa844bd78aafe487f37ec1187ce4c8e7a09efcdf30f0a2b1f",
+    "scripts/run_project.py": "4dcc73a212f3a6ab3d3aa103696d428f04e8a5dcfe212e68dd0c904c762c8475",
+    "scripts/run_sql.py": "670eb3d82856e7aaaf77e27b6350d0ff1739a7f2ed09772db389e4cd78baef98",
+    "sql/01_order_structure.sql": "0ff923cfaef7ef89ddadb6888ae8a49e410498dec92e836067435862f0131364",
+    "sql/02_order_mart.sql": "2a50288ea4fdab916f4c1a05bea648542d0c47413c8e2992f68d8d6bfebab029",
+    "sql/03_order_enrichment.sql": "c36b988520407404fd89eedb9f355b77ca436f6af6ffb84075ee370282b0ce5c",
+    "src/audit_keys.py": "6d55868b9f895b0b1af317758fa966d618dd40e69fcff7825d1ad4eb3fc4a420",
+    "src/audit_missing_timestamps.py": "4c5edefbe7b04f544b00030a0ade78fc8e46593d50c8631018623265b5cf04e8",
+    "src/enrichment.py": "71f2f85baf1c6b3b0766910dbe6eeff392db85c8f3e995d5bd617e5c50ccc6f7",
+    "src/evaluation.py": "29e578cbeb00386408119b1258abdfc5853eda9bb45f522abf406c237da6ec31",
+    "src/reporting.py": "5be5f043583af0bc06d74b9d18f8083852cb88a7501ef3250f210cf6d89add6b",
+    "src/snapshots.py": "490db855eb01421eea5e301bf4866a0ae7972e319a5b5ab62d51964e7d1369b8"
+  },
+  "source_manifest_sha256": "d4d2ad7ca3619c9fc2e6fe9d22659097cfc95c28d6d5ec292b22d795cdfeb415"
+}

@@ -1,0 +1,6 @@
+table,candidate_key,rows,rows_with_missing_key,rows_in_duplicate_keys,status
+orders,order_id,99441,0,0,PASS
+items,order_id + order_item_id,112650,0,0,PASS
+customers,customer_id,99441,0,0,PASS
+sellers,seller_id,3095,0,0,PASS
+products,product_id,32951,0,0,PASS

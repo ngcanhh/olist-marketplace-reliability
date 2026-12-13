@@ -1,0 +1,18 @@
+{
+  "verified_at_utc": "2026-12-13T19:24:15.651528+00:00",
+  "source_files_checksum_verified": 9,
+  "order_mart_checks_passed": 15,
+  "enrichment_checks_passed": 7,
+  "automated_tests_passed": 14,
+  "public_notebook_executed_code_cells": 5,
+  "public_notebook_errors": 0,
+  "clean_reproduction_without_private_notes": "PASS",
+  "clean_reproduction_policy_metrics_match": "PASS",
+  "workbook_formula_and_style_checks": "PASS",
+  "workbook_missing_zero_changed_invalid_driver_checks": "PASS",
+  "html_scenario_driver_checks": "PASS",
+  "github_exclusion_audit": "PASS",
+  "public_authored_language": "English",
+  "actual_intervention_or_savings_measured": false,
+  "github_published": false
+}

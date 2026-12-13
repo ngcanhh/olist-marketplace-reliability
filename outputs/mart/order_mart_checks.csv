@@ -1,0 +1,16 @@
+check,observed,expected,status
+order_rows_preserved,99441,99441,PASS
+null_or_duplicate_order_ids,0,0,PASS
+item_rows_reconciled,112650,112650,PASS
+single_seller_scope_consistent,0,0,PASS
+lateness_eligibility_not_null,0,0,PASS
+lateness_scope_is_delivered,0,0,PASS
+preparation_eligibility_not_null,0,0,PASS
+preparation_scope_is_delivered,0,0,PASS
+transit_eligibility_not_null,0,0,PASS
+transit_scope_is_delivered,0,0,PASS
+is_late_null_matches_eligibility,0,0,PASS
+preparation_hours_null_matches_eligibility,0,0,PASS
+transit_hours_null_matches_eligibility,0,0,PASS
+preparation_hours_nonnegative,0,0,PASS
+transit_hours_nonnegative,0,0,PASS

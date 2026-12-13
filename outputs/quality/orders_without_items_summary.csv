@@ -1,0 +1,7 @@
+metric,count
+orders_without_items,775
+without_items_with_parsed_approval_time,629
+without_items_with_parsed_handover_time,1
+without_items_with_parsed_delivery_time,0
+without_items_with_payment_record,775
+without_items_with_review_record,756

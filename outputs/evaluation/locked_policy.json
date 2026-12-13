@@ -1,0 +1,49 @@
+{
+  "selected_policy": "volume",
+  "challenger_policy": "expected_late",
+  "selection_basis": "Highest pooled validation capture at primary capacity; simpler-policy tie break; validation follow-up matures before test",
+  "categories": [
+    "bed_bath_table",
+    "sports_leisure",
+    "health_beauty",
+    "furniture_decor",
+    "computers_accessories"
+  ],
+  "configuration": {
+    "version": 2,
+    "category_freeze_date": "2017-10-01",
+    "top_categories": 5,
+    "validation_months": [
+      "2017-10-01",
+      "2017-11-01",
+      "2017-12-01"
+    ],
+    "test_months": [
+      "2018-04-01",
+      "2018-05-01",
+      "2018-06-01"
+    ],
+    "lookback_days": 84,
+    "maturity_gap_days": 14,
+    "recent_volume_days": 28,
+    "minimum_resolved_orders": 20,
+    "minimum_observed_share": 0.9,
+    "seller_prior_strength": 50,
+    "peer_prior_strength": 100,
+    "followup_days": 60,
+    "primary_capacity": 10,
+    "capacities": [
+      5,
+      10,
+      20
+    ],
+    "random_seed": 42
+  },
+  "interval": {
+    "method": "conditional weekly-block bootstrap; fixed fitted shortlists",
+    "blocks": 16,
+    "lower_difference_pp": -1.724324526048664,
+    "upper_difference_pp": 0.398406374501992,
+    "limitation": "Does not include policy-selection uncertainty or all cross-week seller dependence; three test months only."
+  }
+}

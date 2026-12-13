@@ -1,0 +1,12 @@
+{
+  "python": "3.15.2",
+  "packages": {
+    "pandas": "3.1.2",
+    "duckdb": "2.0.1",
+    "matplotlib": "3.11.2"
+  },
+  "duckdb_smoke_result": 2,
+  "source_csv_count": 9,
+  "notebook_executed_code_cells": 6,
+  "notebook_errors": 0
+}

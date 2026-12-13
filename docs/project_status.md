@@ -1,0 +1,23 @@
+# Project Status
+
+The historical analytical case study is complete locally. GitHub publication and a real business intervention have not occurred.
+
+| Step | Work | Status |
+| --- | --- | --- |
+| 1 | Business decision, stakeholder, review capacity and scope | Complete |
+| 2 | Environment, original acquisition, checksums and inventory | Complete |
+| 3 | Key, missingness, timestamp and no-item audits | Complete |
+| 4 | Raw DuckDB layer and count reconciliation | Complete |
+| 5 | Delivery mart, KPI flags and boundary tests | Complete |
+| 6 | Product/payment/review enrichment and diagnosis | Complete |
+| 7 | As-of seller snapshots and eligibility coverage | Complete |
+| 8 | Four comparable ranking policies | Complete |
+| 9 | Label-mature validation, test, sensitivity and uncertainty | Complete |
+| 10 | Historical shortlist, coverage queue, economics and pilot design | Complete analytically; actual pilot needs an organisation |
+| 11 | Memo, report, executed notebook, reproduction and CV evidence | Complete |
+
+Fifteen delivery-mart checks, seven enrichment checks and fourteen tests protect the data/evaluation contracts. The run manifest records code/configuration hashes and versions.
+
+Primary result: volume captures 110 of 419 eligible-pool late orders at ten reviews/month in April–June 2018: 26.3% within the pool, 13.4% of all observed late targets. No prevented delays or realised savings are established.
+
+Personal notes, raw data, databases and credentials are excluded from proposed GitHub files. The optional Excel scenario workbook is a formula-based snapshot; the Python pipeline regenerates its portable HTML/CSV equivalents.

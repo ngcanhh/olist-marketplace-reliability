@@ -1,0 +1,5 @@
+relationship,child_rows,missing_child_key_rows,unmatched_child_rows,status
+orders.customer_id -> customers.customer_id,99441,0,0,PASS
+items.order_id -> orders.order_id,112650,0,0,PASS
+items.seller_id -> sellers.seller_id,112650,0,0,PASS
+items.product_id -> products.product_id,112650,0,0,PASS

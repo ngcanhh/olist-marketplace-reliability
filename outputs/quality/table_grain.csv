@@ -1,0 +1,6 @@
+table,expected_grain,rows,columns
+orders,One order,99441,8
+items,One item record within an order,112650,7
+customers,One order-associated customer record; not a unique person,99441,5
+sellers,One seller,3095,4
+products,One product,32951,9

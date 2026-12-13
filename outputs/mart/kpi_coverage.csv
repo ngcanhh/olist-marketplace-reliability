@@ -1,0 +1,4 @@
+kpi,all_orders,delivered_orders,eligible_orders,eligible_single_seller_orders,ineligible_delivered_orders,eligible_pct_of_delivered
+lateness,99441,96478,96470,95195,8,99.9917
+preparation,99441,96478,95112,93870,1366,98.5841
+transit,99441,96478,96281,95029,197,99.7958

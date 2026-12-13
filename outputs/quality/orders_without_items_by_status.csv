@@ -1,0 +1,9 @@
+order_status,total_orders_in_status,orders_without_items,without_items_pct_within_status,share_of_without_items_pct
+approved,2,0,0.0,0.0
+canceled,625,164,26.24,21.1613
+created,5,5,100.0,0.6452
+delivered,96478,0,0.0,0.0
+invoiced,314,2,0.6369,0.2581
+processing,301,0,0.0,0.0
+shipped,1107,1,0.0903,0.129
+unavailable,609,603,99.0148,77.8065

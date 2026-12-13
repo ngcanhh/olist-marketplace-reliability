@@ -1,0 +1,3 @@
+is_late,eligible_orders,rated_orders,low_reviews,low_review_rate_among_rated
+False,88674,88194,7692.0,0.08721681747057623
+True,6521,6369,3970.0,0.6233317632281363

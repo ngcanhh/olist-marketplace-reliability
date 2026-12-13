@@ -1,0 +1,25 @@
+.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.DS_Store
+.env
+.env.*
+kaggle.json
+data/raw/*
+!data/raw/.gitkeep
+data/interim/*
+!data/interim/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+*.duckdb
+*.duckdb.wal
+work/
+
+# Personal tutorials, exercises and interview practice stay local.
+/learning/
+/Untitled*.ipynb
+
+# Delivery bundles and workbook-authoring diagnostics stay local.
+/outputs/*github*.zip
+*.inspect.ndjson

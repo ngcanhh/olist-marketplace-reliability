@@ -1,0 +1,7 @@
+# Direct dependencies. Exact installed versions go in requirements-lock.txt.
+pandas
+duckdb
+matplotlib
+jupyterlab
+ipykernel
+certifi

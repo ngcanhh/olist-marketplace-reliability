@@ -1,0 +1,9 @@
+check,rows,evaluated_rows,not_evaluated_rows,issue_count,issue_pct_of_evaluated,status
+approval_before_purchase,99441,99281,160,0,0.0,NO_ISSUES_OBSERVED
+handover_before_purchase,99441,97658,1783,166,0.17,REVIEW
+handover_before_approval,99441,97644,1797,1359,1.3918,REVIEW
+delivery_before_purchase,99441,96476,2965,0,0.0,NO_ISSUES_OBSERVED
+delivery_before_approval,99441,96462,2979,61,0.0632,REVIEW
+delivery_before_handover,99441,96475,2966,23,0.0238,REVIEW
+promised_date_before_purchase_date,99441,99441,0,0,0.0,NO_ISSUES_OBSERVED
+shipping_limit_before_purchase,112650,112650,0,0,0.0,NO_ISSUES_OBSERVED

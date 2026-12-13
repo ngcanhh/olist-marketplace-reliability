@@ -1,0 +1,9 @@
+order_status,orders,single_seller_orders,lateness_eligible_single_seller,unknown_category_orders
+approved,2,2.0,0.0,0.0
+canceled,625,461.0,0.0,14.0
+created,5,0.0,0.0,0.0
+delivered,96478,95203.0,95195.0,1353.0
+invoiced,314,312.0,0.0,7.0
+processing,301,301.0,0.0,12.0
+shipped,1107,1104.0,0.0,24.0
+unavailable,609,5.0,0.0,0.0

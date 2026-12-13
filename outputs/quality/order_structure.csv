@@ -1,0 +1,8 @@
+metric,count
+order_rows,99441
+item_rows,112650
+distinct_order_ids_in_items,98666
+order_rows_without_items,775
+linked_orders_with_one_known_seller,97388
+linked_orders_with_multiple_known_sellers,1278
+linked_orders_without_known_seller,0

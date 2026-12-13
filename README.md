@@ -87,4 +87,4 @@ Source: [Olist Brazilian E-Commerce Public Dataset](https://www.kaggle.com/datas
 
 This is a historical 2016–2018 Brazilian case study. The final source snapshot lacks metadata change logs and cancellation event times. Completed-outcome histories and evidence thresholds create selection bias. The primary test period has three months. The protocol was corrected during development to fix label timing; this is a development backtest, not a preregistered independent replication. No causal intervention effect, seller fault, platform profit or current Olist performance is identified.
 
-GitHub publication is separate from local preparation. Personal notes, credentials, raw data, virtual environment and generated databases are excluded by `.gitignore`.
+Repository: [https://github.com/ngcanhh/olist-marketplace-reliability](https://github.com/ngcanhh/olist-marketplace-reliability). Personal notes, credentials, raw data, virtual environment and generated databases are excluded by `.gitignore`.

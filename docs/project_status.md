@@ -1,6 +1,6 @@
 # Project Status
 
-The historical analytical case study is complete locally. GitHub publication and a real business intervention have not occurred.
+The historical analytical case study is complete and published at [https://github.com/ngcanhh/olist-marketplace-reliability](https://github.com/ngcanhh/olist-marketplace-reliability). A real business intervention has not occurred.
 
 | Step | Work | Status |
 | --- | --- | --- |

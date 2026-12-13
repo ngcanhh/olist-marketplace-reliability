@@ -1,0 +1,15 @@
+{
+  "repository": "https://github.com/ngcanhh/olist-marketplace-reliability",
+  "branch": "main",
+  "initial_publication_commit": "595914f04680b8dfd5477baf8e6fb0961418ca42",
+  "published_at_utc": "2026-12-13T19:40:16.313751+00:00",
+  "initial_files_verified_by_blob_sha": 83,
+  "excluded": [
+    "learning notes",
+    "raw CSVs",
+    "virtual environment",
+    "generated database",
+    "credentials"
+  ],
+  "method": "GitHub connector Git data API; all initial published file hashes matched local files"
+}

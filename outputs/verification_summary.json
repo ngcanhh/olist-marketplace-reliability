@@ -14,5 +14,7 @@
   "github_exclusion_audit": "PASS",
   "public_authored_language": "English",
   "actual_intervention_or_savings_measured": false,
-  "github_published": false
+  "github_published": true,
+  "github_repository": "https://github.com/ngcanhh/olist-marketplace-reliability",
+  "publication_verified_at_utc": "2026-12-13T19:40:16.313491+00:00"
 }

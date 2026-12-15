@@ -10,10 +10,10 @@ A reproducible SQL and pandas study that turns 99,441 historical orders into rec
 
 Reading times below are approximate; they are not pipeline runtimes.
 
-- **Quick overview (~1 minute):** recommendation and chart below.
+- **Quick overview:** recommendation and chart below.
 - **Full report:** [Read the decision report on GitHub](outputs/decision_report.md), including charts, coverage, the seller shortlist and break-even assumptions.
-- **Decision summary (~3 minutes):** [Decision memo](docs/decision_memo.md).
-- **Analytical walkthrough (~5 minutes):** [Executed results notebook](notebooks/01_results.ipynb).
+- **Decision summary:** [Decision memo](docs/decision_memo.md).
+- **Analytical walkthrough:** [Executed results notebook](notebooks/01_results.ipynb).
 - **Technical review:** [SQL mart](sql/02_order_mart.sql), [enrichment](sql/03_order_enrichment.sql), [snapshots](src/snapshots.py) and [tests](tests/).
 
 ## Recommendation and measured result

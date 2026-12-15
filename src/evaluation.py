@@ -74,6 +74,16 @@ def pooled_summary(metrics):
 
 def validate_protocol(config):
     """All validation labels must mature before the first test decision."""
+    capacities=config['capacities']
+    if (not capacities or any(type(value) is not int or value<=0 for value in capacities)
+            or len(set(capacities))!=len(capacities)
+            or config['primary_capacity'] not in capacities):
+        raise ValueError('Capacities must be unique positive integers and include primary_capacity')
+    for split in ['validation','test']:
+        months=[pd.Timestamp(value) for value in config[f'{split}_months']]
+        if (not months or any(pd.isna(value) or value!=value.normalize() or value.day!=1 for value in months)
+                or months!=sorted(set(months))):
+            raise ValueError(f'{split} months must be unique, ordered month-start dates')
     validation_end=max(pd.Timestamp(value)+pd.offsets.MonthBegin(1)
                        +pd.Timedelta(days=config['followup_days']) for value in config['validation_months'])
     if validation_end>min(pd.Timestamp(value) for value in config['test_months']):
@@ -181,7 +191,7 @@ def run():
         'Insufficient resolved history; monitor onboarding and data completeness',
         'Low observed outcome share; investigate unresolved events before performance ranking')
     coverage_queue.to_csv(action_dir/'historical_june_2018_coverage_queue.csv',index=False)
-    row=summary.loc[summary.split.eq('test') & summary.capacity.eq(10) & summary.policy.eq(chosen)].iloc[0]
+    row=summary.loc[summary.split.eq('test') & summary.capacity.eq(config['primary_capacity']) & summary.policy.eq(chosen)].iloc[0]
     print(f'Validation-selected policy: {chosen}. Test capture: {row.capture:.3%}; volume: {row.volume_capture:.3%}.')
     return decision
 

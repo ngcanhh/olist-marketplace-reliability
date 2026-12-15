@@ -4,6 +4,18 @@
 
 A reproducible SQL and pandas study that turns 99,441 historical orders into reconciled analytical tables, time-aware seller features, comparable prioritisation policies and an operational recommendation.
 
+**Stack:** SQL · DuckDB · Python · pandas · Matplotlib · Excel scenario modelling.
+
+## Start here
+
+Reading times below are approximate; they are not pipeline runtimes.
+
+- **Quick overview (~1 minute):** recommendation and chart below.
+- **Full report:** [Read the decision report on GitHub](outputs/decision_report.md), including charts, coverage, the seller shortlist and break-even assumptions.
+- **Decision summary (~3 minutes):** [Decision memo](docs/decision_memo.md).
+- **Analytical walkthrough (~5 minutes):** [Executed results notebook](notebooks/01_results.ipynb).
+- **Technical review:** [SQL mart](sql/02_order_mart.sql), [enrichment](sql/03_order_enrichment.sql), [snapshots](src/snapshots.py) and [tests](tests/).
+
 ## Recommendation and measured result
 
 Retain the **recent-volume baseline** for the primary capacity of ten seller reviews per month. It won October–December 2017 validation. On April–June 2018 test months:
@@ -23,7 +35,8 @@ At capacity twenty, expected-late targeting captures 192 late orders against vol
 
 ## Explore the evidence
 
-- [Standalone decision report](outputs/decision_report.html): charts, coverage and an editable break-even scenario. Download and open in a browser; GitHub displays HTML as source.
+- [Decision report — read directly on GitHub](outputs/decision_report.md): charts, coverage, seller shortlist and a break-even example.
+- [Standalone interactive HTML](outputs/decision_report.html): download the file and open it in a browser to edit scenario assumptions. The GitHub file view displays HTML source code.
 - [Decision memo](docs/decision_memo.md): recommendation, economics and controlled pilot.
 - [Executed results notebook](notebooks/01_results.ipynb): concise analytical walkthrough.
 - [Methodology](docs/methodology.md): definitions, chronology, policy formulas and interpretation limits.
@@ -59,7 +72,7 @@ The downloader obtains the original public Kaggle archive, extracts only expecte
 python -m unittest discover -s tests -v
 ```
 
-Outputs include fifteen delivery-mart validations, seven enrichment reconciliations, fourteen automated tests and `outputs/run_manifest.json` with configuration/code hashes and package versions.
+Outputs include fifteen delivery-mart validations, seven enrichment reconciliations, nineteen automated tests and `outputs/run_manifest.json` with configuration/code/test/dependency hashes and package versions. A rebuild invalidates the previous success status before starting; failed or interrupted steps cannot leave an old `PASS` as the current run.
 
 ## Pipeline and repository
 

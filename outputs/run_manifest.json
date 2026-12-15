@@ -1,5 +1,6 @@
 {
-  "completed_at_utc": "2026-12-13T19:22:33.289685+00:00",
+  "started_at_utc": "2026-12-15T09:27:12.309410+00:00",
+  "completed_at_utc": "2026-12-15T09:27:21.995911+00:00",
   "status": "PASS",
   "python": "3.15.2",
   "notebook_executed": true,
@@ -11,22 +12,29 @@
   },
   "input_and_code_sha256": {
     "config/analysis.json": "bbcc46dea0a96cb52df40102d7d06e4104014b481d9454f3d0b6cc71ac7ac9a9",
+    "requirements-lock.txt": "307e9d06850bc6f2974d1f78bc42257e12247e8912776b71896758b5f18f09cc",
+    "requirements.txt": "206220ad30d0755080beb8c32f251ccd01fb9b247a74e411741efd201647f270",
     "scripts/build_database.py": "21f8d9c986176d20a2763fc3806b46580c7645670f7a4167a7499a72eee1cab0",
     "scripts/build_order_mart.py": "f45a3f86b921c4b1bb3b08844749a1c395044105404f2b15eaf7c786320d734f",
-    "scripts/build_results_notebook.py": "8b4cfcd6714e62aac872959ba21737eb90e5426dad2d9a29a3a67bf27a23e996",
+    "scripts/build_results_notebook.py": "d21d37eebdfd43a9115143cf1a2d78b9b4c9627d3f8fb8fafce2db2e71b2f61d",
     "scripts/download_data.py": "98586837242d92c660a4b728034f07444651556a9c67260e0f9655ca56f13e9d",
     "scripts/inventory_raw.py": "666a69e53295628fa844bd78aafe487f37ec1187ce4c8e7a09efcdf30f0a2b1f",
-    "scripts/run_project.py": "4dcc73a212f3a6ab3d3aa103696d428f04e8a5dcfe212e68dd0c904c762c8475",
+    "scripts/run_project.py": "b24b3f310180baafcb0775d6d56ba3d619a00e9c95c04637ae33263110cd3599",
     "scripts/run_sql.py": "670eb3d82856e7aaaf77e27b6350d0ff1739a7f2ed09772db389e4cd78baef98",
     "sql/01_order_structure.sql": "0ff923cfaef7ef89ddadb6888ae8a49e410498dec92e836067435862f0131364",
     "sql/02_order_mart.sql": "2a50288ea4fdab916f4c1a05bea648542d0c47413c8e2992f68d8d6bfebab029",
     "sql/03_order_enrichment.sql": "c36b988520407404fd89eedb9f355b77ca436f6af6ffb84075ee370282b0ce5c",
     "src/audit_keys.py": "6d55868b9f895b0b1af317758fa966d618dd40e69fcff7825d1ad4eb3fc4a420",
     "src/audit_missing_timestamps.py": "4c5edefbe7b04f544b00030a0ade78fc8e46593d50c8631018623265b5cf04e8",
-    "src/enrichment.py": "71f2f85baf1c6b3b0766910dbe6eeff392db85c8f3e995d5bd617e5c50ccc6f7",
-    "src/evaluation.py": "29e578cbeb00386408119b1258abdfc5853eda9bb45f522abf406c237da6ec31",
-    "src/reporting.py": "5be5f043583af0bc06d74b9d18f8083852cb88a7501ef3250f210cf6d89add6b",
-    "src/snapshots.py": "490db855eb01421eea5e301bf4866a0ae7972e319a5b5ab62d51964e7d1369b8"
+    "src/enrichment.py": "a3cc2f4039aa108ebb45ed94e43942fbf51082d785e0e2ad6c0aa49ea91322d0",
+    "src/evaluation.py": "d73d51fd191463a8e5094e4c547505860ec9910e27943ac859851b157523c9af",
+    "src/reporting.py": "1cfd1c4973280f2ca2d800027d59024e005a547affb792f4a911e0d551e4d902",
+    "src/snapshots.py": "490db855eb01421eea5e301bf4866a0ae7972e319a5b5ab62d51964e7d1369b8",
+    "tests/test_evaluation.py": "1ef054882e8c53dcbb20f01203900e6e6951b652e94e912165890d868fc9dcc3",
+    "tests/test_order_mart.py": "3c015441fb137f874457f66f7513ad999294988f6d25059c53daa81c3ad85497",
+    "tests/test_reporting.py": "2c501f795ebb424b9e6779929199d0be4ad11ca4c5170844a78a8089e658bee7",
+    "tests/test_run_project.py": "0d5bb3acf6faefccc36073cdd45293db60742f149cb469c2fe4e4dab77ce448f",
+    "tests/test_snapshots.py": "f2c2168b6916034285642e82e0c92965393f049af0c13db7c89326f00cdd9ab3"
   },
   "source_manifest_sha256": "d4d2ad7ca3619c9fc2e6fe9d22659097cfc95c28d6d5ec292b22d795cdfeb415"
 }

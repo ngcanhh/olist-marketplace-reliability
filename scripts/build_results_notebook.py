@@ -19,7 +19,7 @@ def main():
     notebook.cells=[
         markdown('''# Olist Marketplace Reliability
 
-**Decision:** Which sellers should an operations team investigate under a capacity of ten reviews per month?
+**Decision:** Which sellers should an operations team investigate under the configured monthly review capacity?
 
 This notebook presents generated evidence. SQL transformations, as-of feature construction and tests live in `sql/`, `src/` and `tests/`. Run `python scripts/run_project.py --execute-notebook` to rebuild the study. Source: [Olist, via Kaggle](https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce), historical 2016–2018 data, CC BY-NC-SA 4.0.'''),
         code('''from pathlib import Path
@@ -30,6 +30,7 @@ from IPython.display import Image, display
 ROOT = next(p for p in [Path.cwd(), *Path.cwd().parents] if (p / "config/analysis.json").exists())
 OUT = ROOT / "outputs"
 decision = json.loads((OUT / "evaluation/locked_policy.json").read_text())
+capacity = decision["configuration"]["primary_capacity"]
 decision'''),
         markdown('''## Order grain and reconciliation
 
@@ -42,7 +43,7 @@ Validation months: October–December 2017. Each target month allows outcome fol
 
 The protocol was corrected during development to add the label-maturity gap. These are development backtests, not a preregistered independent replication. No threshold was selected for a favourable test lift.'''),
         code('''results = pd.read_csv(OUT / "evaluation/pooled_policy_results.csv")
-display(results.loc[(results.capacity == 10), ["split", "policy", "captured_late_orders", "eligible_late_orders", "capture", "capture_difference_pp"]])
+display(results.loc[(results.capacity == capacity), ["split", "policy", "captured_late_orders", "eligible_late_orders", "capture", "capture_difference_pp"]])
 display(Image(filename=str(OUT / "figures/policy_comparison.png")))'''),
         markdown('''## Coverage and uncertainty
 
@@ -59,7 +60,7 @@ scenarios = pd.read_csv(OUT / "actions/benefit_scenarios.csv")
 display(scenarios.loc[(scenarios.policy == decision["selected_policy"]) & (scenarios.effectiveness_assumption == .25) & (scenarios.benefit_per_avoided_late_event_CU == 25) & (scenarios.cost_per_review_CU == 25)])'''),
         markdown('''## Recommendation
 
-Use the validation-selected rule and retain the simpler volume baseline unless an appropriately powered pilot supplies evidence for a better operational policy. The current backtest does not justify a causal impact claim. See `docs/decision_memo.md` and `docs/methodology.md` for the recommendation and limits.'''),
+Use the validation-selected rule at the declared review capacity; compare it with the volume baseline and report the uncertainty. The current backtest does not justify a causal impact claim. See `docs/decision_memo.md` and `docs/methodology.md` for the recommendation and limits.'''),
     ]
     if args.execute:
         from nbclient import NotebookClient

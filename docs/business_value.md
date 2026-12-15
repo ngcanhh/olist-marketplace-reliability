@@ -24,7 +24,7 @@ The primary denominator is conditional: 419 late outcomes among 10,305 observed 
 ## What business value is established?
 
 1. **A measured policy choice:** there is no demonstrated reason to replace the existing volume baseline with the tested scoring alternatives at the primary capacity. Additional model implementation and maintenance effort would need justification. That effort was not costed, so no saved amount is claimed.
-2. **A reproducible operational process:** explicit definitions and reconciled joins produce a repeatable shortlist and an evidence-poor seller queue. Fourteen tests and source checks protect the process against specific data and evaluation failures. Adoption benefits still require an organisation to measure them.
+2. **A reproducible operational process:** explicit definitions and reconciled joins produce a repeatable shortlist and an evidence-poor seller queue. Nineteen tests and source checks protect the process against specific data, evaluation, reporting and rebuild-status failures. Adoption benefits still require an organisation to measure them.
 3. **A financial decision threshold:** 110 captured events across thirty seller-month review slots provide an explicit scenario base. With assumed cost 25 CU per review and assumed benefit 25 CU per avoided late event, break-even prevention effectiveness is 27.3%. Assuming 25% gives -62.50 CU, so positive economics cannot be presumed. CU is an illustrative currency unit, not an observed ledger amount.
 4. **A measurement plan:** seller-level randomisation, outcome coverage, costs and promise-length guardrails define how an organisation could establish whether investigation actually helps customers and is worth funding.
 
@@ -46,8 +46,23 @@ This is evidence for analytical reasoning and engineering discipline. It is not 
 
 ## Suggested CV wording
 
-- Built a reproducible SQL and pandas pipeline integrating eight relational sources into a reconciled 99,441-order analytical mart, with KPI-specific data-quality controls and fourteen automated tests.
-- Benchmarked four seller-prioritisation policies across six monthly decision windows; evaluated a validation-selected volume baseline capturing 26.3% of eligible-pool late outcomes and documented coverage, uncertainty and intervention break-even requirements.
+**Olist Marketplace Reliability | Personal Data Analytics Project**
+
+SQL, DuckDB, Python, pandas, Matplotlib, Excel
+
+[GitHub repository](https://github.com/ngcanhh/olist-marketplace-reliability)
+
+- Integrated eight relational sources into a 99,441-order SQL/DuckDB mart; reconciled order grain and monetary totals with KPI-specific data-quality checks.
+- Compared four seller-prioritisation policies using time-based validation and testing; recommended the volume baseline, which captured 110 of 419 late orders in the eligible test cohort at ten reviews/month.
+- Delivered a reproducible Python pipeline, nineteen automated tests, a decision report, seller investigation shortlist and an Excel break-even scenario model.
+
+For a two-bullet CV, keep the first two and add "delivered an investigation shortlist and break-even model" to the second if space permits. This is a completed historical portfolio study; do not describe it as an Olist employment engagement or a deployed intervention. Power BI, Tableau and DAX are not used in this repository and should not be listed as project tools.
+
+## Portfolio scope for Data Analyst / BI applications
+
+The finished case study demonstrates SQL joins and aggregation, analytical data modelling, data-quality controls, descriptive visualisation, time-based comparison and business communication. The report includes an investigation shortlist and an editable scenario; the repository includes an executed walkthrough and reproducible outputs.
+
+Further modelling or infrastructure is not required to close this historical study. A separate Power BI implementation could demonstrate DAX, relationships, slicers and report navigation for roles specifically requiring those tools. It is a future tool-specific extension, not an existing deliverable. Independent data and an organisational pilot would address evidence limitations; adding a more complex score to the same backtest would not establish causal business value.
 
 ## Short interview explanation
 

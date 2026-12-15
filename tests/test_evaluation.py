@@ -10,6 +10,21 @@ from src.evaluation import pooled_summary, select_policy, validate_protocol
 
 
 class EvaluationTests(unittest.TestCase):
+    def test_primary_capacity_must_be_available_and_positive(self):
+        original=json.loads((Path(__file__).resolve().parents[1]/'config/analysis.json').read_text())
+        for capacities,primary in [([5,20],10),([0,10],10),([10,10],10)]:
+            with self.subTest(capacities=capacities,primary=primary):
+                with self.assertRaisesRegex(ValueError,'Capacities'):
+                    validate_protocol(dict(original,capacities=capacities,primary_capacity=primary))
+        validate_protocol(dict(original,primary_capacity=20))
+
+    def test_decision_months_cannot_repeat_or_start_midmonth(self):
+        original=json.loads((Path(__file__).resolve().parents[1]/'config/analysis.json').read_text())
+        for months in [[],['2018-04-15'],['2018-04-01','2018-04-01'],['2018-05-01','2018-04-01']]:
+            with self.subTest(months=months):
+                with self.assertRaisesRegex(ValueError,'month-start'):
+                    validate_protocol(dict(original,test_months=months))
+
     def test_followup_must_mature_before_test(self):
         config=json.loads((Path(__file__).resolve().parents[1]/'config/analysis.json').read_text())
         validate_protocol(config)

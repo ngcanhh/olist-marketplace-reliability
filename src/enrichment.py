@@ -67,7 +67,7 @@ def run():
                 SUM(CASE WHEN is_late THEN 1 ELSE 0 END) AS late_orders,
                 AVG(CASE WHEN is_late THEN 1.0 ELSE 0.0 END) AS late_rate
                 FROM mart.order_enriched WHERE has_single_seller AND eligible_lateness
-                GROUP BY dominant_category ORDER BY eligible_orders DESC''',
+                GROUP BY dominant_category ORDER BY eligible_orders DESC, dominant_category''',
             'review_association': '''SELECT is_late, COUNT(*) AS eligible_orders,
                 COUNT(review_score) AS rated_orders,
                 SUM(CASE WHEN review_score<=2 THEN 1 ELSE 0 END) AS low_reviews,

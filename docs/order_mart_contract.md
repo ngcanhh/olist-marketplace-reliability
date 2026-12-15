@@ -6,6 +6,26 @@
 
 `has_single_seller` means exactly one seller is identified and linked to seller metadata. It is an attribution-scope flag, separate from KPI eligibility. Platform-level KPI reporting may include multi-seller orders; initial seller diagnosis additionally filters on `has_single_seller`.
 
+## Join model
+
+```mermaid
+flowchart LR
+    O["Orders: 1 row/order"] --> D["order_delivery: 1 row/order"]
+    C["Customers: 1 row/customer_id"] --> D
+    I["Items: many rows/order"] --> IS["Item count + seller summary: 1 row/order"]
+    IS --> D
+    S["Sellers: 1 row/seller_id"] --> D
+    I --> IT["Products + category translation → item totals: 1 row/order"]
+    P["Payments: many rows/order"] --> PT["Payment totals: 1 row/order"]
+    R["Reviews: potentially many rows/order"] --> RT["Review count + first review: 1 row/order"]
+    D --> E["order_enriched: 99,441 rows"]
+    IT --> E
+    PT --> E
+    RT --> E
+```
+
+Order tables form the base; metadata and order summaries are left-joined using a unique key on the right. Aggregation occurs before item, payment and review summaries meet; joining their detail rows directly would multiply counts and monetary values. Seller metadata is attached only for the single-seller summary. Full item-category, payment and review evidence still remains available for enrichment.
+
 ## Timestamp fields
 
 `purchase_at`, `approved_at`, `handover_at`, `delivered_at` and `promised_at` are parsed source timestamps. Source fields remain unchanged in the raw schema. No timezone conversion or missing-date imputation is performed. Chronology diagnostics may be NULL when a required endpoint is absent; NULL does not mean a chronology check passed.

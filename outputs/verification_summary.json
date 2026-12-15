@@ -3,7 +3,7 @@
   "source_files_checksum_verified": 9,
   "order_mart_checks_passed": 15,
   "enrichment_checks_passed": 7,
-  "automated_tests_passed": 14,
+  "automated_tests_passed": 19,
   "public_notebook_executed_code_cells": 5,
   "public_notebook_errors": 0,
   "clean_reproduction_without_private_notes": "PASS",
@@ -16,5 +16,33 @@
   "actual_intervention_or_savings_measured": false,
   "github_published": true,
   "github_repository": "https://github.com/ngcanhh/olist-marketplace-reliability",
-  "publication_verified_at_utc": "2026-12-13T19:40:16.313491+00:00"
+  "publication_verified_at_utc": "2026-12-13T19:40:16.313491+00:00",
+  "finalization_review": {
+    "verified_at_utc": "2026-12-15T09:15:14.721341+00:00",
+    "scope": "Local Data Analyst portfolio finalization; remote publication record above refers to the earlier release",
+    "pipeline_status": "PASS",
+    "notebook_executed_code_cells": 5,
+    "notebook_errors": 0,
+    "automated_tests_passed": 19,
+    "order_mart_checks_passed": 15,
+    "enrichment_checks_passed": 7,
+    "report_section_links": "PASS",
+    "report_shortlist_rows": 10,
+    "primary_result_unchanged": true,
+    "code_config_test_dependency_hashes": "PASS",
+    "changed_chart_visual_inspection": "PASS",
+    "browser_layout_preview": "Unavailable: browser security policy blocks local file URLs",
+    "existing_workbook": "Unchanged; prior workbook checks retained above"
+  },
+  "github_readability_review": {
+    "verified_at_utc": "2026-12-15T09:28:01.822930+00:00",
+    "pipeline_status": "PASS",
+    "automated_tests_passed": 19,
+    "notebook_executed_code_cells": 5,
+    "readable_report": "outputs/decision_report.md",
+    "readme_and_report_local_links": "PASS",
+    "report_chart_links": 5,
+    "html_usage": "Download and open locally for interactive scenarios",
+    "primary_result_unchanged": true
+  }
 }

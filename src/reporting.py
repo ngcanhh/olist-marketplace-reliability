@@ -217,7 +217,7 @@ def run():
     <div id="scenario" class="scenario"></div>
     <p>To establish actual value, run a seller-level controlled pilot, measure subsequent delivery outcomes and guard against mechanically improving on-time rates by extending promises.</p></section>
     <footer>Source: <a href="https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce">Olist Brazilian E-Commerce Public Dataset</a>, CC BY-NC-SA 4.0.
-    Source orders: 2016–2018. No source CSVs or personal learning notes are distributed in this report. Reproduction and assumptions are documented in the repository.</footer>'''
+    Source orders: 2016–2018.</footer>'''
     script=f'''const observed={{late:{int(primary.captured_late_orders)},reviews:{int(primary.reviewed_sellers)}}};
     function update(){{const el=document.getElementById('scenario');const inputs=['eff','benefit','cost'].map(id=>document.getElementById(id));
     if(inputs.some(x=>x.value===''||!Number.isFinite(Number(x.value)))){{el.textContent='Enter all three numeric assumptions.';return;}}

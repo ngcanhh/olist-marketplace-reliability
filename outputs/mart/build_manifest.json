@@ -1,5 +1,5 @@
 {
-  "built_at_utc": "2026-12-15T09:27:16.488278+00:00",
+  "built_at_utc": "2026-12-16T16:36:45.671928+00:00",
   "sql_sha256": "67217e64b976f5ae34a60af45c751d2ca1848c1c0a1a465eb4d9716047f68eb2",
   "table": "mart.order_delivery",
   "rows": 99441

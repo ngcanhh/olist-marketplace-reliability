@@ -1,4 +1,4 @@
-# Business Value and Interview Discussion
+# Business Value
 
 ## What decision does this study support?
 
@@ -29,47 +29,3 @@ The primary denominator is conditional: 419 late outcomes among 10,305 observed 
 4. **A measurement plan:** seller-level randomisation, outcome coverage, costs and promise-length guardrails define how an organisation could establish whether investigation actually helps customers and is worth funding.
 
 No actual seller intervention was run. No causal delay reduction, realised savings, retained revenue, seller fault or profit is measured. Captured late events are opportunities for investigation, not automatically preventable events.
-
-## Why a simple winner can still support a strong analyst portfolio
-
-The recommendation can be simple even when trustworthy evaluation requires substantial analytical work. The demonstrated skills are:
-
-- Translating limited operational capacity into a measurable decision, objective and comparison.
-- Modelling one-row-per-order data from eight relational sources without multiplying orders or money.
-- Applying KPI-specific missingness and chronology rules instead of deleting every incomplete record.
-- Reconstructing event-time snapshots, waiting for outcome labels to mature and separating validation from subsequent evaluation.
-- Implementing and comparing shrinkage and peer adjustment while allowing the baseline to win.
-- Communicating denominators, coverage, uncertainty, negative scenario economics and the difference between association and intervention impact.
-- Delivering executable code, an executed notebook, a decision report, shortlist and transparent scenario workbook.
-
-This is evidence for analytical reasoning and engineering discipline. It is not a claim of production experience, independent authorship of every assisted code line or proven commercial impact. The candidate should understand the code and explain these choices before using them in an interview.
-
-## Suggested CV wording
-
-**Olist Marketplace Reliability | Personal Data Analytics Project**
-
-SQL, DuckDB, Python, pandas, Matplotlib, Excel
-
-[GitHub repository](https://github.com/ngcanhh/olist-marketplace-reliability)
-
-- Integrated eight relational sources into a 99,441-order SQL/DuckDB mart; reconciled order grain and monetary totals with KPI-specific data-quality checks.
-- Compared four seller-prioritisation policies using time-based validation and testing; recommended the volume baseline, which captured 110 of 419 late orders in the eligible test cohort at ten reviews/month.
-- Delivered a reproducible Python pipeline, nineteen automated tests, a decision report, seller investigation shortlist and an Excel break-even scenario model.
-
-For a two-bullet CV, keep the first two and add "delivered an investigation shortlist and break-even model" to the second if space permits. This is a completed historical portfolio study; do not describe it as an Olist employment engagement or a deployed intervention. Power BI, Tableau and DAX are not used in this repository and should not be listed as project tools.
-
-## Portfolio scope for Data Analyst / BI applications
-
-The finished case study demonstrates SQL joins and aggregation, analytical data modelling, data-quality controls, descriptive visualisation, time-based comparison and business communication. The report includes an investigation shortlist and an editable scenario; the repository includes an executed walkthrough and reproducible outputs.
-
-Further modelling or infrastructure is not required to close this historical study. A separate Power BI implementation could demonstrate DAX, relationships, slicers and report navigation for roles specifically requiring those tools. It is a future tool-specific extension, not an existing deliverable. Independent data and an organisational pilot would address evidence limitations; adding a more complex score to the same backtest would not establish causal business value.
-
-## Short interview explanation
-
-“I investigated how an operations team should allocate ten seller reviews per month. I first reconciled the order-level data, then constructed historical seller features without future outcomes. I compared volume, late-rate, expected-late-volume and peer-adjusted policies using time-ordered validation and test windows. Volume captured 110 eligible late orders, versus 109 for expected-late targeting, so I found no evidence to justify extra complexity at that capacity. I also showed the coverage limitation and calculated the effectiveness needed for an intervention to break even. The next business step would be a controlled pilot, because targeting performance alone does not establish prevented delays or savings.”
-
-## What should be challenged in an interview?
-
-Why choose total events rather than late rate? Why ten reviews? What information existed at each cutoff? How do unresolved outcomes affect eligibility? Why leave validation follow-up time? Why shrink small samples? Why does the peer-adjusted objective differ? Why are 26.3% and 13.4% both correct? What would establish incremental value over volume? How would a pilot avoid improving on-time rates merely by extending promised delivery dates?
-
-The protocol was corrected during development after initial test exploration. Describe it as a reproducible development backtest, not a preregistered independent confirmation. Independent replication would require separate data.

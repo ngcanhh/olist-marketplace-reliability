@@ -8,8 +8,6 @@ A reproducible SQL and pandas study that turns 99,441 historical orders into rec
 
 ## Start here
 
-Reading times below are approximate; they are not pipeline runtimes.
-
 - **Quick overview:** recommendation and chart below.
 - **Full report:** [Read the decision report on GitHub](outputs/decision_report.md), including charts, coverage, the seller shortlist and break-even assumptions.
 - **Decision summary:** [Decision memo](docs/decision_memo.md).
@@ -38,9 +36,9 @@ At capacity twenty, expected-late targeting captures 192 late orders against vol
 - [Decision report — read directly on GitHub](outputs/decision_report.md): charts, coverage, seller shortlist and a break-even example.
 - [Standalone interactive HTML](outputs/decision_report.html): download the file and open it in a browser to edit scenario assumptions. The GitHub file view displays HTML source code.
 - [Decision memo](docs/decision_memo.md): recommendation, economics and controlled pilot.
-- [Executed results notebook](notebooks/01_results.ipynb): concise analytical walkthrough.
+- [Executed results notebook](notebooks/01_results.ipynb): code and saved outputs for reviewing reconciliation, policy comparisons and the historical shortlist.
 - [Methodology](docs/methodology.md): definitions, chronology, policy formulas and interpretation limits.
-- [Business value and interview discussion](docs/business_value.md): what the results establish, why the simple baseline can win and honest CV wording.
+- [Business value](docs/business_value.md): the operational decision, measured results, economic assumptions and interpretation limits.
 - [Historical June shortlist](outputs/actions/historical_june_2018_shortlist.csv) and [coverage queue](outputs/actions/historical_june_2018_coverage_queue.csv).
 - [Excel scenario workbook](outputs/scenario/intervention_scenarios.xlsx): editable assumptions with live formulas. The HTML scenario and CSV are the portable pipeline equivalents.
 

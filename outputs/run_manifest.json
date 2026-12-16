@@ -1,6 +1,6 @@
 {
-  "started_at_utc": "2026-12-15T09:27:12.309410+00:00",
-  "completed_at_utc": "2026-12-15T09:27:21.995911+00:00",
+  "started_at_utc": "2026-12-16T16:36:40.909511+00:00",
+  "completed_at_utc": "2026-12-16T16:36:51.454940+00:00",
   "status": "PASS",
   "python": "3.15.2",
   "notebook_executed": true,
@@ -28,7 +28,7 @@
     "src/audit_missing_timestamps.py": "4c5edefbe7b04f544b00030a0ade78fc8e46593d50c8631018623265b5cf04e8",
     "src/enrichment.py": "a3cc2f4039aa108ebb45ed94e43942fbf51082d785e0e2ad6c0aa49ea91322d0",
     "src/evaluation.py": "d73d51fd191463a8e5094e4c547505860ec9910e27943ac859851b157523c9af",
-    "src/reporting.py": "1cfd1c4973280f2ca2d800027d59024e005a547affb792f4a911e0d551e4d902",
+    "src/reporting.py": "6ed62aebfd47720788ce9f259b03de0d4eb7562496c6dbbcc95220e8017b373c",
     "src/snapshots.py": "490db855eb01421eea5e301bf4866a0ae7972e319a5b5ab62d51964e7d1369b8",
     "tests/test_evaluation.py": "1ef054882e8c53dcbb20f01203900e6e6951b652e94e912165890d868fc9dcc3",
     "tests/test_order_mart.py": "3c015441fb137f874457f66f7513ad999294988f6d25059c53daa81c3ad85497",
